@@ -12,7 +12,7 @@ let b = 11 //int
 
 console.log(typeof b)
 
-let c = {"name": "Sadaf Iqbal"} //object
+let c = {"name": "Junaid Iqbal"} //object
 
 console.log(typeof c)
 
@@ -27,7 +27,7 @@ let e = true
 console.log(typeof e)
 
 
-let f = [1,2,3,'Faaiz', 'Sadaf Iqbal'] // well I thought this would be a array maybe but it's object ok..
+let f = [1,2,3,'Faaiz', 'Junaid Iqbal'] // well I thought this would be a array maybe but it's object ok..
 
 console.log(typeof f)
 

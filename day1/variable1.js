@@ -8,8 +8,8 @@
 // - Current employment status
 // Use appropriate variable declarations and data types. Print all information.
 
-const Sadaf = {"name": "Sadaf Iqbal", "age": 25, "cgpa": 3.26, "isGraduated": true, "employmentStatus": "Employed"};
+const Junaid = {"name": "Junaid Iqbal", "age": 25, "cgpa": 3.26, "isGraduated": true, "employmentStatus": "Employed"};
 
-console.log(typeof Sadaf.name)
+console.log(typeof Junaid.name)
 
-console.log(Sadaf)
+console.log(Junaid)
